@@ -1,0 +1,7 @@
+.env
+tmp/
+*.exe
+*.log
+vendor/
+coverage.out
+coverage.html
